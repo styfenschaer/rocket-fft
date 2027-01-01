@@ -60,7 +60,7 @@ jobs:
 
       # Building from the sdist (not the checkout) proves the sdist is complete.
       # Configuration lives in [tool.cibuildwheel] in pyproject.toml.
-      - uses: pypa/cibuildwheel@f9b966cfadf4109556cadc5bb39ddb72d0ce664e # v4.3.5
+      - uses: pypa/cibuildwheel@c00fd09edf27d24e38c7ca523f71e198115bee93 # v4.4.0
         with:
           package-dir: ${{ env.SDIST }}
           output-dir: wheelhouse
